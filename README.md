@@ -20,7 +20,7 @@ In your GitHub Actions workflow, use this action like so:
 
 ```yaml
       - name: Install mypy from PyPI
-        uses: install-pinned/mypy@286ae6b2fc3300ed75a313ab8ce24f8aff652d42  # 2.4.1
+        uses: install-pinned/mypy@fda8a08e6424c5af52d64d5449bdbe8c6c30449e  # 2.5.0
 ```
 
 You can [set up Dependabot](https://docs.github.com/en/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot#example-dependabotyml-file-for-github-actions)
